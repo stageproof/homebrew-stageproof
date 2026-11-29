@@ -1,26 +1,26 @@
 class Stageproof < Formula
-  desc "Check a Helm chart upgrade before you merge it"
+  desc "Catch breaking Helm chart upgrades before they hit your cluster"
   homepage "https://github.com/stageproof/stageproof"
-  version "0.5.4"
+  version "0.6.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/stageproof/stageproof/releases/download/v0.5.4/stageproof_0.5.4_darwin_arm64.tar.gz"
-      sha256 "b082e75546f3d12230292d40de5b76465d4b5e1cee6b5dcbc3a1dbec81d9d053"
+      url "https://github.com/stageproof/stageproof/releases/download/v0.6.0/stageproof_0.6.0_darwin_arm64.tar.gz"
+      sha256 "450c360db92c58b4969ab7f071d4ee9a9aa42c21701999798c25ee5c0b8f72ca"
     else
-      url "https://github.com/stageproof/stageproof/releases/download/v0.5.4/stageproof_0.5.4_darwin_amd64.tar.gz"
-      sha256 "725e804cc7fbaed5cac0df27225a94e07a61f57c1df1f4f4c889b19f1c8551a7"
+      url "https://github.com/stageproof/stageproof/releases/download/v0.6.0/stageproof_0.6.0_darwin_amd64.tar.gz"
+      sha256 "bb63f9dba180da9d7a7c951e4365aa6aef239ba6c7025c5fae222dc89add15ae"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/stageproof/stageproof/releases/download/v0.5.4/stageproof_0.5.4_linux_arm64.tar.gz"
-      sha256 "4e55b00858406d35062305d18b45ecf8abb5034e4280dd6f08cc1d7717c03bf5"
+      url "https://github.com/stageproof/stageproof/releases/download/v0.6.0/stageproof_0.6.0_linux_arm64.tar.gz"
+      sha256 "65581e3ab67d1516a3425a74fa1f8aba4090532aedcc1c1371c92fa4933aa513"
     else
-      url "https://github.com/stageproof/stageproof/releases/download/v0.5.4/stageproof_0.5.4_linux_amd64.tar.gz"
-      sha256 "dfc4d17540a82253836ec5a4817814e404c711b5b2455433ea84eb9ddc88812b"
+      url "https://github.com/stageproof/stageproof/releases/download/v0.6.0/stageproof_0.6.0_linux_amd64.tar.gz"
+      sha256 "b034b7532d727e1bcc7dcd7facc6c7fd0d2e8f71588d86bc9428dc8f1c4a6254"
     end
   end
 
@@ -29,6 +29,6 @@ class Stageproof < Formula
   end
 
   test do
-    assert_match "v0.5.4", shell_output("#{bin}/stageproof version")
+    assert_match "v0.6.0", shell_output("#{bin}/stageproof version")
   end
 end
